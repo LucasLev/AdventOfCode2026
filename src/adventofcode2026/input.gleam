@@ -24,7 +24,6 @@ pub fn path_for(day: Int, kind: InputKind) -> String {
 }
 
 pub fn load(day: Int, kind: InputKind) -> Result(String, InputError) {
-  echo kind
   let path = path_for(day, kind)
   case simplifile.read(from: path) {
     Ok(raw) -> Ok(normalize(raw))

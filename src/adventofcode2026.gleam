@@ -35,9 +35,14 @@ fn run_day(day_arg: String, kind: input.InputKind) {
 fn dispatch(day: Int, content: String) {
   case day {
     1 -> {
-      io.println("Day 1 Part 1: " <> int.to_string(day01.part1(content)))
-      io.println("Day 1 Part 2: " <> int.to_string(day01.part2(content)))
+      print(#(day01.part1(content), day01.part2(content)), 1)
     }
     _ -> io.println("Day " <> int.to_string(day) <> " is not implemented yet.")
   }
+}
+
+fn print(results: #(Int, Int), for day: Int) {
+  io.println("Day " <> int.to_string(day))
+  io.println("Part 1: " <> int.to_string(results.0))
+  io.println("Part 2: " <> int.to_string(results.1))
 }
