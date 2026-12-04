@@ -1,4 +1,5 @@
 import adventofcode2026/days/day01
+import adventofcode2026/days/day02
 import adventofcode2026/input.{Example, Puzzle}
 import argv
 import gleam/int
@@ -36,6 +37,9 @@ fn dispatch(day: Int, content: String) {
   case day {
     1 -> {
       print(#(day01.part1(content), day01.part2(content)), 1)
+    }
+    2 -> {
+      print(#(day02.part1(content), day02.part2(content)), 2)
     }
     _ -> io.println("Day " <> int.to_string(day) <> " is not implemented yet.")
   }
